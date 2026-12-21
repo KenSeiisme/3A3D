@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://3a3d.vercel.app/sitemap.xml
+Sitemap: https://kenseiisme.github.io/3A3D/sitemap.xml
