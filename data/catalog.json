@@ -101,6 +101,24 @@
       "height": 267
     },
     {
+      "id": "audi-rs-2-avant",
+      "name": "Audi RS 2 Avant",
+      "brand": "audi",
+      "image": "assets/cars/audi-rs-2-avant.webp",
+      "specs": {
+        "Engine": "2.2L Turbocharged I5",
+        "Power": "311 bhp (232 kW)",
+        "Torque": "302 lb⋅ft (409 N·m)",
+        "Drive type": "All-Wheel Drive",
+        "Weight": "3517 lbs (1595 kg)"
+      },
+      "power": 311,
+      "drive": "awd",
+      "topics": [],
+      "width": 840,
+      "height": 333
+    },
+    {
       "id": "audi-rs4",
       "name": "Audi RS4",
       "brand": "audi",
@@ -168,7 +186,7 @@
       },
       "power": 306,
       "drive": "awd",
-      "topics": [],
+      "topics": ["classic"],
       "width": 840,
       "height": 292
     },
@@ -240,7 +258,7 @@
       },
       "power": 302,
       "drive": "rwd",
-      "topics": [],
+      "topics": ["classic"],
       "width": 840,
       "height": 271
     },
@@ -276,7 +294,7 @@
       },
       "power": 197,
       "drive": "awd",
-      "topics": [],
+      "topics": ["classic"],
       "width": 840,
       "height": 404
     },
@@ -330,7 +348,7 @@
       },
       "power": 113,
       "drive": "fwd",
-      "topics": [],
+      "topics": ["classic"],
       "width": 840,
       "height": 335
     },
@@ -353,6 +371,24 @@
       "height": 391
     },
     {
+      "id": "dodge-challenger-rt-1970",
+      "name": "Dodge Challenger R/T 1970",
+      "brand": "dodge",
+      "image": "assets/cars/dodge-challenger-rt-1970.webp",
+      "specs": {
+        "Engine": "7.0L Naturally-Aspirated V8",
+        "Power": "425 bhp (317 kW)",
+        "Torque": "490 lb⋅ft (664 N·m)",
+        "Drive type": "Rear-Wheel Drive",
+        "Weight": "3800 lbs (1724 kg)"
+      },
+      "power": 425,
+      "drive": "rwd",
+      "topics": ["classic"],
+      "width": 840,
+      "height": 321
+    },
+    {
       "id": "dodge-challenger-srt",
       "name": "Dodge Challenger SRT",
       "brand": "dodge",
@@ -369,6 +405,24 @@
       "topics": [],
       "width": 840,
       "height": 286
+    },
+    {
+      "id": "dodge-charger-daytona-hemi",
+      "name": "Dodge Charger Daytona Hemi",
+      "brand": "dodge",
+      "image": "assets/cars/dodge-charger-daytona-hemi.webp",
+      "specs": {
+        "Engine": "7.0L Naturally-Aspirated V8",
+        "Power": "425 bhp (317 kW)",
+        "Torque": "490 lb⋅ft (664 N·m)",
+        "Drive type": "Rear-Wheel Drive",
+        "Weight": "3875 lbs (1758 kg)"
+      },
+      "power": 425,
+      "drive": "rwd",
+      "topics": ["classic"],
+      "width": 840,
+      "height": 311
     },
     {
       "id": "dodge-charger-hellcat",
@@ -389,24 +443,6 @@
       "height": 273
     },
     {
-      "id": "dodge-charger-daytona-hemi",
-      "name": "Dodge Charger Daytona Hemi",
-      "brand": "dodge",
-      "image": "assets/cars/dodge-charger-daytona-hemi.webp",
-      "specs": {
-        "Engine": "7.0L Naturally-Aspirated V8",
-        "Power": "425 bhp (317 kW)",
-        "Torque": "490 lb⋅ft (664 N·m)",
-        "Drive type": "Rear-Wheel Drive",
-        "Weight": "3875 lbs (1758 kg)"
-      },
-      "power": 425,
-      "drive": "rwd",
-      "topics": [],
-      "width": 840,
-      "height": 311
-    },
-    {
       "id": "dodge-charger-rt",
       "name": "Dodge Charger RT",
       "brand": "dodge",
@@ -420,9 +456,27 @@
       },
       "power": 425,
       "drive": "rwd",
-      "topics": [],
+      "topics": ["classic"],
       "width": 840,
       "height": 309
+    },
+    {
+      "id": "dodge-coronet-super-bee",
+      "name": "Dodge Coronet Super Bee",
+      "brand": "dodge",
+      "image": "assets/cars/dodge-coronet-super-bee.webp",
+      "specs": {
+        "Engine": "7.0L Naturally-Aspirated V8",
+        "Power": "425 bhp (317 kW)",
+        "Torque": "490 lb⋅ft (664 N·m)",
+        "Drive type": "Rear-Wheel Drive",
+        "Weight": "3420 lbs (1551 kg)"
+      },
+      "power": 425,
+      "drive": "rwd",
+      "topics": ["classic"],
+      "width": 840,
+      "height": 381
     },
     {
       "id": "dodge-dart-gt",
@@ -510,7 +564,7 @@
       },
       "power": 262,
       "drive": "rwd",
-      "topics": [],
+      "topics": ["classic"],
       "width": 840,
       "height": 270
     },
@@ -528,7 +582,7 @@
       },
       "power": 300,
       "drive": "rwd",
-      "topics": [],
+      "topics": ["classic"],
       "width": 840,
       "height": 272
     },
@@ -582,7 +636,7 @@
       },
       "power": 478,
       "drive": "rwd",
-      "topics": [],
+      "topics": ["classic"],
       "width": 840,
       "height": 246
     },
@@ -749,6 +803,42 @@
       "height": 381
     },
     {
+      "id": "ford-escort-rs-cosworth",
+      "name": "Ford Escort RS Cosworth",
+      "brand": "ford",
+      "image": "assets/cars/ford-escort-rs-cosworth.webp",
+      "specs": {
+        "Engine": "2.0L Turbocharged I4",
+        "Power": "224 bhp (167 kW)",
+        "Torque": "224 lb⋅ft (304 N·m)",
+        "Drive type": "All-Wheel Drive",
+        "Weight": "2811 lbs (1275 kg)"
+      },
+      "power": 224,
+      "drive": "awd",
+      "topics": [],
+      "width": 840,
+      "height": 457
+    },
+    {
+      "id": "ford-escort-rs1600",
+      "name": "Ford Escort RS1600",
+      "brand": "ford",
+      "image": "assets/cars/ford-escort-rs1600.webp",
+      "specs": {
+        "Engine": "1.6L Naturally-Aspirated I4",
+        "Power": "113 bhp (84 kW)",
+        "Torque": "110 lb⋅ft (149 N·m)",
+        "Drive type": "Rear-Wheel Drive",
+        "Weight": "1918 lbs (870 kg)"
+      },
+      "power": 113,
+      "drive": "rwd",
+      "topics": ["classic"],
+      "width": 833,
+      "height": 311
+    },
+    {
       "id": "ford-fiesta-st",
       "name": "Ford Fiesta ST",
       "brand": "ford",
@@ -816,7 +906,7 @@
       },
       "power": 506,
       "drive": "awd",
-      "topics": [],
+      "topics": ["classic"],
       "width": 840,
       "height": 351
     },
@@ -983,6 +1073,24 @@
       "height": 274
     },
     {
+      "id": "honda-s800",
+      "name": "Honda S800",
+      "brand": "honda",
+      "image": "assets/cars/honda-s800.webp",
+      "specs": {
+        "Engine": "0.8L Naturally-Aspirated I4",
+        "Power": "70 bhp (52 kW)",
+        "Torque": "48 lb⋅ft (65 N·m)",
+        "Drive type": "Rear-Wheel Drive",
+        "Weight": "1565 lbs (710 kg)"
+      },
+      "power": 70,
+      "drive": "rwd",
+      "topics": ["classic"],
+      "width": 662,
+      "height": 302
+    },
+    {
       "id": "lamborghini-aventador-lp-780-4-ultimae",
       "name": "Lamborghini Aventador LP 780-4 Ultimae",
       "brand": "lamborghini",
@@ -1014,7 +1122,7 @@
       },
       "power": 350,
       "drive": "rwd",
-      "topics": [],
+      "topics": ["classic"],
       "width": 840,
       "height": 316
     },
@@ -1050,7 +1158,7 @@
       },
       "power": 255,
       "drive": "rwd",
-      "topics": [],
+      "topics": ["classic"],
       "width": 840,
       "height": 253
     },
@@ -1068,7 +1176,7 @@
       },
       "power": 365,
       "drive": "rwd",
-      "topics": [],
+      "topics": ["classic"],
       "width": 840,
       "height": 278
     },
@@ -1086,7 +1194,7 @@
       },
       "power": 350,
       "drive": "rwd",
-      "topics": [],
+      "topics": ["classic"],
       "width": 743,
       "height": 216
     },
@@ -1230,7 +1338,7 @@
       },
       "power": 69,
       "drive": "awd",
-      "topics": [],
+      "topics": ["classic"],
       "width": 840,
       "height": 449
     },
@@ -1379,6 +1487,24 @@
       "height": 307
     },
     {
+      "id": "mitsubishi-galant-vr-4",
+      "name": "Mitsubishi Galant VR-4",
+      "brand": "mitsubishi",
+      "image": "assets/cars/mitsubishi-galant-vr-4.webp",
+      "specs": {
+        "Engine": "2.0L Turbocharged I4",
+        "Power": "237 bhp (177 kW)",
+        "Torque": "224 lb⋅ft (304 N·m)",
+        "Drive type": "All-Wheel Drive",
+        "Weight": "2976 lbs (1350 kg)"
+      },
+      "power": 237,
+      "drive": "awd",
+      "topics": [],
+      "width": 774,
+      "height": 364
+    },
+    {
       "id": "mitsubishi-gto",
       "name": "Mitsubishi GTO",
       "brand": "mitsubishi",
@@ -1428,7 +1554,7 @@
       },
       "power": 188,
       "drive": "rwd",
-      "topics": [],
+      "topics": ["classic"],
       "width": 840,
       "height": 295
     },
@@ -1446,7 +1572,7 @@
       },
       "power": 160,
       "drive": "rwd",
-      "topics": [],
+      "topics": ["classic"],
       "width": 840,
       "height": 282
     },
@@ -1541,6 +1667,24 @@
       "height": 280
     },
     {
+      "id": "nissan-skyline-2000gt-r",
+      "name": "Nissan Skyline 2000GT-R",
+      "brand": "nissan",
+      "image": "assets/cars/nissan-skyline-2000gt-r.webp",
+      "specs": {
+        "Engine": "2.0L Naturally-Aspirated I6",
+        "Power": "160 bhp (119 kW)",
+        "Torque": "133 lb⋅ft (180 N·m)",
+        "Drive type": "Rear-Wheel Drive",
+        "Weight": "2425 lbs (1100 kg)"
+      },
+      "power": 160,
+      "drive": "rwd",
+      "topics": ["classic"],
+      "width": 830,
+      "height": 350
+    },
+    {
       "id": "nissan-skyline-gt-r-87",
       "name": "Nissan Skyline GT-R 87",
       "brand": "nissan",
@@ -1554,7 +1698,7 @@
       },
       "power": 206,
       "drive": "rwd",
-      "topics": [],
+      "topics": ["classic"],
       "width": 692,
       "height": 234
     },
@@ -1626,7 +1770,7 @@
       },
       "power": 109,
       "drive": "rwd",
-      "topics": [],
+      "topics": ["classic"],
       "width": 840,
       "height": 263
     },
@@ -1680,7 +1824,7 @@
       },
       "power": 296,
       "drive": "rwd",
-      "topics": [],
+      "topics": ["classic"],
       "width": 840,
       "height": 294
     },
@@ -1734,7 +1878,7 @@
       },
       "power": 128,
       "drive": "rwd",
-      "topics": ["initial-d"],
+      "topics": ["initial-d", "classic"],
       "width": 840,
       "height": 293
     },
@@ -2022,7 +2166,7 @@
       },
       "power": 53,
       "drive": "rwd",
-      "topics": [],
+      "topics": ["classic"],
       "width": 840,
       "height": 341
     },
@@ -2058,7 +2202,7 @@
       },
       "power": 75,
       "drive": "rwd",
-      "topics": [],
+      "topics": ["classic"],
       "width": 840,
       "height": 362
     },
