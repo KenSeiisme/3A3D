@@ -119,6 +119,24 @@
       "height": 333
     },
     {
+      "id": "audi-rs-3-sedan",
+      "name": "Audi RS 3 Sedan",
+      "brand": "audi",
+      "image": "assets/cars/audi-rs-3-sedan.webp",
+      "specs": {
+        "Engine": "2.5L Turbocharged I5",
+        "Power": "394 bhp (294 kW)",
+        "Torque": "354 lb⋅ft (480 N·m)",
+        "Drive type": "All-Wheel Drive",
+        "Weight": "3593 lbs (1630 kg)"
+      },
+      "power": 394,
+      "drive": "awd",
+      "topics": [],
+      "width": 795,
+      "height": 356
+    },
+    {
       "id": "audi-rs4",
       "name": "Audi RS4",
       "brand": "audi",
@@ -225,6 +243,24 @@
       "topics": [],
       "width": 840,
       "height": 348
+    },
+    {
+      "id": "chrysler-me-four-twelve-concept",
+      "name": "Chrysler ME Four-Twelve Concept",
+      "brand": "chrysler",
+      "image": "assets/cars/chrysler-me-four-twelve-concept.webp",
+      "specs": {
+        "Engine": "6.0L Quad-Turbocharged V12",
+        "Power": "850 bhp (634 kW)",
+        "Torque": "849 lb⋅ft (1151 N·m)",
+        "Drive type": "Rear-Wheel Drive",
+        "Weight": "2880 lbs (1306 kg)"
+      },
+      "power": 850,
+      "drive": "rwd",
+      "topics": [],
+      "width": 186,
+      "height": 77
     },
     {
       "id": "chrysler-pt-cruiser-gt",
@@ -983,6 +1019,24 @@
       "height": 304
     },
     {
+      "id": "honda-cr-x-sir",
+      "name": "Honda CR-X SiR",
+      "brand": "honda",
+      "image": "assets/cars/honda-cr-x-sir.webp",
+      "specs": {
+        "Engine": "1.6L Naturally-Aspirated I4",
+        "Power": "158 bhp (118 kW)",
+        "Torque": "112 lb⋅ft (152 N·m)",
+        "Drive type": "Front-Wheel Drive",
+        "Weight": "2161 lbs (980 kg)"
+      },
+      "power": 158,
+      "drive": "fwd",
+      "topics": [],
+      "width": 786,
+      "height": 329
+    },
+    {
       "id": "honda-cr-z",
       "name": "Honda CR-Z",
       "brand": "honda",
@@ -1107,6 +1161,24 @@
       "topics": [],
       "width": 840,
       "height": 250
+    },
+    {
+      "id": "lamborghini-countach-lp5000-qv",
+      "name": "Lamborghini Countach LP5000 QV",
+      "brand": "lamborghini",
+      "image": "assets/cars/lamborghini-countach-lp5000-qv.webp",
+      "specs": {
+        "Engine": "5.2L Naturally-Aspirated V12",
+        "Power": "455 bhp (339 kW)",
+        "Torque": "369 lb⋅ft (500 N·m)",
+        "Drive type": "Rear-Wheel Drive",
+        "Weight": "3284 lbs (1490 kg)"
+      },
+      "power": 455,
+      "drive": "rwd",
+      "topics": ["classic"],
+      "width": 840,
+      "height": 289
     },
     {
       "id": "lamborghini-espada-400-gt-1973",
@@ -1271,6 +1343,24 @@
       "height": 417
     },
     {
+      "id": "land-rover-range-rover",
+      "name": "Land Rover Range Rover",
+      "brand": "landrover",
+      "image": "assets/cars/land-rover-range-rover.webp",
+      "specs": {
+        "Engine": "3.5L Naturally-Aspirated V8",
+        "Power": "135 bhp (101 kW)",
+        "Torque": "185 lb⋅ft (251 N·m)",
+        "Drive type": "All-Wheel Drive",
+        "Weight": "3800 lbs (1724 kg)"
+      },
+      "power": 135,
+      "drive": "awd",
+      "topics": ["classic"],
+      "width": 756,
+      "height": 406
+    },
+    {
       "id": "land-rover-range-rover-sport-svr",
       "name": "Land Rover Range Rover Sport SVR",
       "brand": "landrover",
@@ -1341,6 +1431,24 @@
       "topics": ["classic"],
       "width": 840,
       "height": 449
+    },
+    {
+      "id": "mazda-cosmo-110s-series-ii",
+      "name": "Mazda Cosmo 110S Series II",
+      "brand": "mazda",
+      "image": "assets/cars/mazda-cosmo-110s-series-ii.webp",
+      "specs": {
+        "Engine": "1.3L Naturally-Aspirated 2-Rotor Rotary",
+        "Power": "128 bhp (95 kW)",
+        "Torque": "103 lb⋅ft (140 N·m)",
+        "Drive type": "Rear-Wheel Drive",
+        "Weight": "2110 lbs (957 kg)"
+      },
+      "power": 128,
+      "drive": "rwd",
+      "topics": ["classic"],
+      "width": 828,
+      "height": 325
     },
     {
       "id": "mazda-mazdaspeed-3",
@@ -1523,6 +1631,24 @@
       "height": 268
     },
     {
+      "id": "mitsubishi-lancer-evolution-vi-gsr",
+      "name": "Mitsubishi Lancer Evolution VI GSR",
+      "brand": "mitsubishi",
+      "image": "assets/cars/mitsubishi-lancer-evolution-vi-gsr.webp",
+      "specs": {
+        "Engine": "2.0L Turbocharged I4",
+        "Power": "280 bhp (209 kW)",
+        "Torque": "300 lb⋅ft (407 N·m)",
+        "Drive type": "All-Wheel Drive",
+        "Weight": "2822 lbs (1280 kg)"
+      },
+      "power": 280,
+      "drive": "awd",
+      "topics": [],
+      "width": 840,
+      "height": 301
+    },
+    {
       "id": "mitsubishi-lancer-evolution-x",
       "name": "Mitsubishi Lancer Evolution X",
       "brand": "mitsubishi",
@@ -1703,6 +1829,24 @@
       "height": 234
     },
     {
+      "id": "nissan-skyline-gt-r-r34",
+      "name": "Nissan Skyline GT-R V-Spec II (R34)",
+      "brand": "nissan",
+      "image": "assets/cars/nissan-skyline-gt-r-r34.webp",
+      "specs": {
+        "Engine": "2.6L Twin-Turbocharged I6",
+        "Power": "327 bhp (244 kW)",
+        "Torque": "293 lb⋅ft (397 N·m)",
+        "Drive type": "All-Wheel Drive",
+        "Weight": "3417 lbs (1550 kg)"
+      },
+      "power": 327,
+      "drive": "awd",
+      "topics": [],
+      "width": 840,
+      "height": 283
+    },
+    {
       "id": "nissan-z",
       "name": "Nissan Z",
       "brand": "nissan",
@@ -1847,6 +1991,24 @@
       "height": 289
     },
     {
+      "id": "porsche-959",
+      "name": "Porsche 959",
+      "brand": "porsche",
+      "image": "assets/cars/porsche-959.webp",
+      "specs": {
+        "Engine": "2.8L Twin-Turbocharged F6",
+        "Power": "450 bhp (336 kW)",
+        "Torque": "369 lb⋅ft (500 N·m)",
+        "Drive type": "All-Wheel Drive",
+        "Weight": "3190 lbs (1447 kg)"
+      },
+      "power": 450,
+      "drive": "awd",
+      "topics": ["classic"],
+      "width": 840,
+      "height": 333
+    },
+    {
       "id": "porsche-macan-turbo",
       "name": "Porsche Macan Turbo",
       "brand": "porsche",
@@ -1863,6 +2025,24 @@
       "topics": [],
       "width": 840,
       "height": 330
+    },
+    {
+      "id": "toyota-2000gt",
+      "name": "Toyota 2000GT",
+      "brand": "toyota",
+      "image": "assets/cars/toyota-2000gt.webp",
+      "specs": {
+        "Engine": "2.0L Naturally-Aspirated I6",
+        "Power": "150 bhp (112 kW)",
+        "Torque": "130 lb⋅ft (176 N·m)",
+        "Drive type": "Rear-Wheel Drive",
+        "Weight": "2550 lbs (1157 kg)"
+      },
+      "power": 150,
+      "drive": "rwd",
+      "topics": ["classic"],
+      "width": 840,
+      "height": 320
     },
     {
       "id": "toyota-ae86",
@@ -2025,6 +2205,24 @@
       "topics": [],
       "width": 840,
       "height": 381
+    },
+    {
+      "id": "vauxhall-insignia-vxr",
+      "name": "Vauxhall Insignia VXR",
+      "brand": "vauxhall",
+      "image": "assets/cars/vauxhall-insignia-vxr.webp",
+      "specs": {
+        "Engine": "2.8L Twin-Turbocharged V6",
+        "Power": "322 bhp (240 kW)",
+        "Torque": "321 lb⋅ft (435 N·m)",
+        "Drive type": "All-Wheel Drive",
+        "Weight": "3880 lbs (1760 kg)"
+      },
+      "power": 322,
+      "drive": "awd",
+      "topics": [],
+      "width": 840,
+      "height": 309
     },
     {
       "id": "vauxhall-lotus-carlton",
